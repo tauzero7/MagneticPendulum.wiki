@@ -2,4 +2,5 @@ The chaotic behavior of a physical system can be illustrated very well by means 
 
 The "magnetic chart" colorize the initial point of the pendulum with the color of the magnet where the pendulum finally stops.
 
-![2D view]( ![2D view](https://github.com/tauzero7/MagneticPendulum/blob/master/examples/exp2d.png)[width=100px height=100px])
+<img src="https://github.com/tauzero7/MagneticPendulum/blob/master/examples/exp2d.png" alt="2D view" width="400" height="303">
+<img src="https://github.com/tauzero7/MagneticPendulum/blob/master/examples/exp3d.png" alt="2D view" width="400" height="303">
