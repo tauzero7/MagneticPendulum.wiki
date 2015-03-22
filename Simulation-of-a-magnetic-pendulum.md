@@ -1,0 +1,1 @@
+The chaotic behavior of a physical system can be illustrated very well by means of a magnetic pendulum.
