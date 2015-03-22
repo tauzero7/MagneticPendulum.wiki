@@ -1,1 +1,3 @@
-The chaotic behavior of a physical system can be illustrated very well by means of a magnetic pendulum.
+The chaotic behavior of a physical system can be illustrated very well by means of a magnetic pendulum. For that, a magnet is fixed at the end of a freely oscillating pendulum, which moves above a set of further magnets. For small displacements, the pendulum moves nearly in a plane. The orientation of the magnets are chosen in such a way, that the pendulum magnet is attracted by the other ones. 
+
+The "magnetic chart" colorize the initial point of the pendulum with the color of the magnet where the pendulum finally stops.
